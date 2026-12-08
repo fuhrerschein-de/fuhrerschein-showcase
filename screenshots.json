@@ -1,0 +1,137 @@
+[
+  {
+    "file": "assets/screens/exam-de.jpg",
+    "language": "de",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "0c9629bb89054c0a79fd3a8aef4f5d5bcdb66c5ff33ab98b1f34c029e9cee782"
+  },
+  {
+    "file": "assets/screens/library-de.jpg",
+    "language": "de",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "17f00446ec91a559bd19ac61ee82a445b8f683fb0c236ed3bb8667a75c70e5b2"
+  },
+  {
+    "file": "assets/screens/progress-de.jpg",
+    "language": "de",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "e08aca1dea16b422ec484a364258e916199ea3c9bbd179929f01430629051f5a"
+  },
+  {
+    "file": "assets/screens/home-de.jpg",
+    "language": "de",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "8fbda650239c25f9497c8c1ab6731aae3858d67a38672ed08066afd1086f3a5b"
+  },
+  {
+    "file": "assets/screens/language-de.jpg",
+    "language": "de",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "1f69a414ce583fbdf0b42b3d38f86d1fcfed5ebc24111d858c93fcc85489966a"
+  },
+  {
+    "file": "assets/screens/exam-ar.jpg",
+    "language": "ar",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "5728a41852d6e1312f7bc5805071c0eb6d48720a146469cd07d77001bf2524dc"
+  },
+  {
+    "file": "assets/screens/library-ar.jpg",
+    "language": "ar",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "f2e83411267a4442719924ddf8cf20a66059e3edd4bb43971990891be5576bd5"
+  },
+  {
+    "file": "assets/screens/progress-ar.jpg",
+    "language": "ar",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "930bcca067b195ac35ddb188768bca88e9b13d6ba7edbe2eccc61af5e103269b"
+  },
+  {
+    "file": "assets/screens/home-ar.jpg",
+    "language": "ar",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "a2c07fbdd3f0d0425b8860a38489df637151c39cb931ecbcb8d929242e2d053b"
+  },
+  {
+    "file": "assets/screens/language-ar.jpg",
+    "language": "ar",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "e441f4aeb7493ab0e9faa46bfc80220cf398834218bf950e8a8ef8298bcc2521"
+  },
+  {
+    "file": "assets/screens/exam-en.jpg",
+    "language": "en",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "2a14c0796d0eb97a8da0d62a336789e09ce0fad4d7f975afca231e1a41019f70"
+  },
+  {
+    "file": "assets/screens/library-en.jpg",
+    "language": "en",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "610439488d9b1d92cffe5f589b3d233f61c10b7894e9ed42ea8a8b0b5257b554"
+  },
+  {
+    "file": "assets/screens/progress-en.jpg",
+    "language": "en",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "d19d7d3eb6eeccb55ef1525adcc0fecba47613de83f6802272a18d8a50682b6c"
+  },
+  {
+    "file": "assets/screens/home-en.jpg",
+    "language": "en",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "7f354cb110239dec10f476fc65dbac5e3bd20acaa327be775ad987221331799e"
+  },
+  {
+    "file": "assets/screens/language-en.jpg",
+    "language": "en",
+    "origin": "Android app screenshot",
+    "appVersion": "1.19.0",
+    "width": 540,
+    "height": 1126,
+    "sha256": "e0a2695b48b793e383c58a1ba03da302994f034eacdca7e22e192a54eb218df0"
+  }
+]

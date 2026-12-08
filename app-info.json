@@ -1,0 +1,80 @@
+{
+  "name": "Führerschein",
+  "version": "1.19.0",
+  "build": 34,
+  "platform": "Android",
+  "languages": [
+    {
+      "code": "de",
+      "name": "Deutsch"
+    },
+    {
+      "code": "ar",
+      "name": "العربية"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "es",
+      "name": "Español"
+    },
+    {
+      "code": "fr",
+      "name": "Français"
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski"
+    },
+    {
+      "code": "it",
+      "name": "Italiano"
+    },
+    {
+      "code": "pl",
+      "name": "Polski"
+    },
+    {
+      "code": "pt",
+      "name": "Português"
+    },
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe"
+    }
+  ],
+  "questions": 1169,
+  "topics": 13,
+  "basicTopics": 6,
+  "classBTopics": 7,
+  "videos": 168,
+  "examQuestions": 30,
+  "catalogueEdition": "2025-04",
+  "catalogueDate": "2025-04-01",
+  "subscription": {
+    "monthlyPrice": 6.99,
+    "examPassPrice": 14.99,
+    "currency": "EUR",
+    "billingPeriod": "month",
+    "internetRequired": true,
+    "status": "planned"
+  },
+  "freeQuestionLimit": 150,
+  "screenshotCount": 15,
+  "repository": "https://github.com/fuhrerschein-de/fuhrerschein-showcase",
+  "siteUrl": "https://fuhrerschein-de.github.io/fuhrerschein-showcase/"
+}
