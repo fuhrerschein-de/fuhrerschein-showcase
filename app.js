@@ -105,12 +105,6 @@ function renderInfo() {
   });
   $('#app-languages').innerHTML = info.languages.map(({ code, name }) =>
     `<li><bdi lang="${escape(code)}">${escape(name)}</bdi></li>`).join('');
-  const repo = $('#repository-link');
-  // No GitHub destination is advertised until a real repository is configured.
-  if (/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(info.repository)) {
-    repo.href = info.repository;
-    repo.hidden = false;
-  }
 }
 
 function renderHero() {
