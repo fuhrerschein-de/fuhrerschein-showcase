@@ -58,6 +58,7 @@ function renderLocale() {
     node.setAttribute('aria-label', c[node.dataset.placeholder]);
   });
   $$('[data-aria]').forEach(node => node.setAttribute('aria-label', c[node.dataset.aria]));
+  $$('[data-play-badge]').forEach(node => { node.src = `assets/play/google-play-${lang}.png`; });
   $$('[data-nav]').forEach(node => { node.textContent = c.nav[Number(node.dataset.nav)]; });
   $$('[data-lang]').forEach(node => node.setAttribute('aria-pressed', String(node.dataset.lang === lang)));
   $$('[data-metric-label]').forEach(node => { node.textContent = c.metrics[Number(node.dataset.metricLabel)]; });
